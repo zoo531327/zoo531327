@@ -1,0 +1,11 @@
+.env
+.env.*
+*.log
+*.local
+*.bak
+*.db
+.DS_Store
+Thumbs.db
+node_modules/
+.vscode/
+__pycache__/
