@@ -6,11 +6,11 @@
 ## Selected Projects
 
 <p>
-<a href="projects/workspace.md"><img src="assets/workspace.png" width="49%" alt="个人智能工作台"></a> <a href="projects/memory.md"><img src="assets/memory.png" width="49%" alt="个人记忆互通系统"></a><br>
-<a href="projects/english.md"><img src="assets/english.png" width="49%" alt="英语学习系统"></a> <a href="projects/modeling.md"><img src="assets/modeling.png" width="49%" alt="数学建模工具库"></a>
+<a href="https://github.com/zoo531327/workbench-scheduler-demo"><img src="assets/workspace.png" width="49%" alt="个人智能工作台"></a> <a href="https://github.com/zoo531327/personal-memory-search-demo"><img src="assets/memory.png" width="49%" alt="个人记忆互通系统"></a><br>
+<a href="https://github.com/zoo531327/english-review-planner-demo"><img src="assets/english.png" width="49%" alt="英语学习系统"></a> <a href="projects/modeling.md"><img src="assets/modeling.png" width="49%" alt="数学建模工具库"></a>
 </p>
 
-点击卡片查看项目介绍。数学建模工具库提供公开源码。
+前三张卡片直达可离线运行的 Python 示例，附模拟数据和测试。第四张卡片介绍 MATLAB 数学建模工具库。
 
 ## Currently Exploring
 
